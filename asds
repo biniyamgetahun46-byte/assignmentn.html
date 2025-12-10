@@ -1,0 +1,45 @@
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>About Me — Biniyam Getahun</title>
+</head>
+<body>
+  <h1>Biniyam Getahun</h1>
+
+  <!-- One paragraph -->
+  <p>
+    I am Biniyam Getahun from Hawassa. I study Electrical and Computer Engineering (2nd year)
+    at Addis Ababa Science and Technology University (AASTU) and I am 20 years old.
+  </p>
+
+  <!-- One image (inline SVG) -->
+  <!-- You can replace this SVG with an <img src="your-photo.jpg" alt="Biniyam"> if you have a photo -->
+  <figure>
+    <svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Avatar">
+      <rect width="160" height="160" rx="16" fill="#e9eef8"/>
+      <circle cx="80" cy="56" r="34" fill="#6b8ec6"/>
+      <rect x="30" y="110" width="100" height="24" rx="8" fill="#6b8ec6"/>
+    </svg>
+    <figcaption style="font-size:0.9rem;">Avatar (replace with your photo if desired)</figcaption>
+  </figure>
+
+  <!-- One unordered list -->
+  <ul>
+    <li>Hometown: Hawassa</li>
+    <li>University: Addis Ababa Science and Technology University (AASTU)</li>
+    <li>Major: Electrical and Computer Engineering</li>
+    <li>Year: 2nd year</li>
+    <li>Age: 20</li>
+  </ul>
+<ol>
+    <li>Hometown: Hawassa</li>
+    <li>University: Addis Ababa Science and Technology University (AASTU)</li>
+    <li>Major: Electrical and Computer Engineering</li>
+    <li>Year: 2nd year</li>
+    <li>Age: 20</li>
+  </ol>
+</body>
+</html>
+```
